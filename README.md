@@ -1,0 +1,1 @@
+# A full-stack web application for managing and reviewing campgrounds. Built with Node.js, Express, MongoDB, and EJS. Features include authentication, Cloudinary image uploads, and user-generated reviews.
